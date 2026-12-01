@@ -1,7 +1,7 @@
 export const profile = {
   name: "Nandhini Sivakumar",
   firstName: "Nandhini",
-  role: "FrontEnd Developer / React Developer",
+  role: "Full Stack Developer (MERN)",
   location: "Hosur, Bengaluru, India",
   
   image: "/images/profilepic.png",
@@ -31,7 +31,9 @@ export const interests = [
   "Backend Development",
   "AI Integration",
   "Database Migration",
-  "Full Stack Development"
+  "Full Stack Development",
+  "REST API development",
+  "MONGO DB Connectivity"
 ];
 
 export const learning = [
@@ -61,6 +63,6 @@ export const education = [
 
 export const courses=[
   { title:"Advanced Diploma in Java Programming",completed:true},
-  {title:"Entri's AI Enhanced Full Stack Development in MERN Stack",completed:false},
+  {title:"Entri's AI Enhanced Full Stack Development in MERN Stack",completed:true},
   {title:"Google UX Professional Certificate",completed:false}
 ]

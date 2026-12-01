@@ -24,14 +24,15 @@ const projects = [
       "AI-assisted goal/task generation",
       "API and backend integration",
       "Deployed online",
+      "REST-ful API's"
     ],
     demonstrates: [
       "React", "State management", "Routing", "API integration",
       "Backend communication", "AI integration", "Responsive UI", "Deployment",
     ],
     image: "/screenshots/taskbloom.png",
-    github: "https://github.com/nandhinifsd/Smart-AI-Enabled-Personal-Task-Manger-and-Goal-Tracker-.git",
-    live: "https://smartpersonaltaskmanagergoaltracker.netlify.app",
+    github: "https://github.com/nandhinifsd/Task-Bloom---ai-enabled-personal-task-manager.git",
+    live: "https://taskbloomtaskmanager.netlify.app/",
   },
   {
     title: "Stampora",
