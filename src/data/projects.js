@@ -13,18 +13,24 @@ const projects = [
       "REST APIs", "Node.js", "Express.js", "JSON Server", "Groq AI", "Web APIs",
     ],
     features: [
-      "User authentication",
+      "Secure JWT authentication",
+      "Password Hashing",
+      "Protected Routes",
+      "REST-ful APIs",
+      "Automated Clean up of Old Tasks in Database",
+       "AI-assisted goal/task generation",
+      "API and backend integration",
+      "User Profile Update",
       "Task management",
       "Goal creation and tracking",
       "Kanban-style task organization",
       "Daily task planning",
       "Progress tracking",
-      "Filtering",
+      "Productivity Streak Calculation",
+      "Task Filtering",
       "Responsive dashboard",
-      "AI-assisted goal/task generation",
-      "API and backend integration",
       "Deployed online",
-      "REST-ful API's"
+      
     ],
     demonstrates: [
       "React", "State management", "Routing", "API integration",
@@ -46,6 +52,7 @@ const projects = [
       "Secure JWT based Login",
       "Protected Routes for Admin and User",
       "React rendering of same component based on role",
+      "Multer Image Upload and image storage in Cloud",
       "Product listing",
       "Product CRUD",
       "Product filtering",
@@ -54,7 +61,7 @@ const projects = [
       "View Customer Information",
       "Order status management",
       "API integration",
-      "Responsive UI","Image Upload"
+      "Responsive UI"
     ],
     demonstrates: ["CRUD operations", "API integration", "Filtering", "Routing", "Frontend development"],
     image: "/screenshots/stampora.png",
