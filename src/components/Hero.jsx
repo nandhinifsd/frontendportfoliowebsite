@@ -40,8 +40,8 @@ const MotionLink=motion.create(Link);
           </motion.p>
 
           <motion.p variants={item} className="mt-5 max-w-xl text-base leading-relaxed text-muted sm:text-lg">
-            I build responsive, easy-to-use web interfaces with React and JavaScript. I enjoy turning practical
-            ideas into working applications, from API-connected dashboards to AI-assisted tools.
+            I build responsive, easy-to-use web interfaces with React and JavaScript and Node.js. I enjoy turning practical
+            ideas into full stack applications, from API-connected dashboards to AI-assisted tools.
           </motion.p>
 
           <motion.div variants={item} className="mt-8 flex flex-wrap gap-3">
