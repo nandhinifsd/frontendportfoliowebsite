@@ -36,12 +36,16 @@ const projects = [
   },
   {
     title: "Stampora",
-    subtitle: "Dashboard to manage Products, Customers and Orders on a single page",
+    subtitle: "CRM Dashboard cum Ecommerce Application with role based authentication ",
     category: "featured",
     description:
-      "A React ecommerce/product management application that lets a company organise and maintain its products, customers and orders from one dashboard.",
+      "A complete Ecommerce App with react front end and Express backend with Mongo DB. It uses Multer to allow users to upload their custom stamp design. This app has both admin and user protected routes and ensures same component perform different actions for user and admin. It has secure jwt authentication for both admin and user login.",
     technologies: ["React", "JavaScript", "React Router", "Axios", "REST APIs", "JSON Server", "CRUD operations"],
     features: [
+      "Role based authorisation",
+      "Secure JWT based Login",
+      "Protected Routes for Admin and User",
+      "React rendering of same component based on role",
       "Product listing",
       "Product CRUD",
       "Product filtering",
@@ -50,12 +54,12 @@ const projects = [
       "View Customer Information",
       "Order status management",
       "API integration",
-      "Responsive UI",
+      "Responsive UI","Image Upload"
     ],
     demonstrates: ["CRUD operations", "API integration", "Filtering", "Routing", "Frontend development"],
     image: "/screenshots/stampora.png",
-    github: "https://github.com/nandhinifsd/React-stampore-project-crudoperations-and-filters-on-products-dashboard.git",
-    live: "https://stampora.netlify.app",
+    github: "https://github.com/nandhinifsd/Complete-Ecommerce-application.git",
+    live: "https://stamporaecommapp.netlify.app/",
   },
   {
     title: "Independence Day Greeting",
