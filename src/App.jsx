@@ -8,11 +8,14 @@ import Projects from "./components/Projects";
 import Education from "./components/Education";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
+import KineticGrid from "./components/KineticGrid";
 
 export default function App() {
   return (
-    // reducedMotion="user" turns off movement animations for people who prefer reduced motion
-    <MotionConfig reducedMotion="user">
+    <KineticGrid>
+    {/* reducedMotion="user" turns off movement animations for people who prefer reduced motion
+  */}  
+  <MotionConfig reducedMotion="user">
       <a
         href="#main"
         className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-accent focus:px-4 focus:py-2 focus:text-white"
@@ -28,10 +31,11 @@ export default function App() {
         <Route path="/contact" element={<Contact />} />
         <Route path="/projects" element={<Projects />} />
         <Route path="/education" element={<Education />} />
-        <Route path="/contact" element={<Contact />} />
+        
         </Routes>
       </main>
       <Footer />
     </MotionConfig>
+    </KineticGrid>
   );
 }
